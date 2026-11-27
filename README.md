@@ -2,15 +2,20 @@
 
 > **Demonstração:** https://hey-pablo.github.io/painel-chamados/
 
+![Painel de Chamados — demonstração](docs/demo.gif)
+
 > **Status: concluído.** Interface completa com KPIs, gráficos, filtros e tabela.
 
 ## O que é
 
 Painel web com os indicadores de uma operação de suporte fictícia: 50 filiais, 60 dias e cerca de 1.500 chamados. Mostra volume, tempo médio de resolução, cumprimento de prazo (SLA) e pendências, com filtros interativos.
 
-![Painel de Chamados — desktop](docs/painel-completo.png)
+## Telas
 
-![Painel de Chamados — mobile](docs/painel-mobile.png)
+- **Desktop completo** — Indicadores, 5 gráficos e tabela de chamados (1440x900, o jitter da Vercel). Manual.
+- **Mobile responsivo** — Layout adaptado para telas menores (390x844). Manual.
+
+A imagem de desktop existente `docs/painel-completo.png` é de dentro do servidor Docker da demonstração real. A imagem mobile já está otimizada em 218 KB (375x4316).
 
 ## O que prova
 
